@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rian.pt</title>
+<meta name="description" content="Mapa dos subdomínios de rian.pt.">
+<link rel="canonical" href="https://rian.pt/">
+<style>
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+  --muted: #5f5f66;
+  --line: #e4e4e7;
+  --accent: #1d4ed8;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111113;
+    --fg: #ededef;
+    --muted: #a1a1aa;
+    --line: #27272a;
+    --accent: #8fb0ff;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 1rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 96px 16px 64px;
+}
+h1 {
+  margin: 0 0 64px;
+  font-size: 3.157rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+h2 {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+section + section { margin-top: 48px; }
+ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+li {
+  display: grid;
+  grid-template-columns: 16rem 1fr auto;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+a {
+  color: var(--fg);
+  font-weight: 500;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+a:hover, a:focus-visible { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+li span { color: var(--muted); }
+li small { font-size: 0.875rem; color: var(--muted); }
+@media (max-width: 40rem) {
+  main { padding-top: 64px; }
+  h1 { margin-bottom: 48px; font-size: 2.369rem; }
+  li { grid-template-columns: 1fr auto; }
+  li span { grid-column: 1 / -1; grid-row: 2; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>rian.pt</h1>
+
+<section>
+<h2>Pessoal</h2>
+<ul>
+<li><a href="https://blog.rian.pt/">blog.rian.pt</a><span>Blogue, projetos e visualizações</span></li>
+<li><a href="https://cv.rian.pt/">cv.rian.pt</a><span>Currículo (PDF)</span></li>
+</ul>
+</section>
+
+<section>
+<h2>Ferramentas</h2>
+<ul>
+<li><a href="https://n8n.rian.pt/">n8n.rian.pt</a><span>Automação de fluxos com n8n</span><small>login</small></li>
+<li><a href="https://cp.rian.pt/">cp.rian.pt</a><span>Reservas CP</span><small>login</small></li>
+<li><a href="https://bomba.rian.pt/">bomba.rian.pt</a><span>Pedidos de presença do grupo no Moodle</span></li>
+<li><a href="https://moodle.rian.pt/">moodle.rian.pt</a><span>Doodle, réplica de treino do Moodle</span><small>login</small></li>
+<li><a href="https://bib.rian.pt/">bib.rian.pt</a><span>Mapa 3D do piso 6 da Biblioteca da FEUP</span></li>
+</ul>
+</section>
+
+<section>
+<h2>Projetos</h2>
+<ul>
+<li><a href="https://cnes.rian.pt/">cnes.rian.pt</a><span>CNES DAM, demonstrador Delta Y</span><small>login</small></li>
+<li><a href="https://discovery.monolitica.rian.pt/">discovery.monolitica.rian.pt</a><span>Discovery, plataforma interna da Monolítica</span><small>login</small></li>
+<li><a href="https://aircook.rian.pt/">aircook.rian.pt</a><span>aircook, air fryer em pré-venda</span></li>
+<li><a href="https://saudade.rian.pt/">saudade.rian.pt</a><span>Chalet e Café Saudade, Sintra</span><small>login</small></li>
+<li><a href="https://graham.scaffolding.rian.pt/">graham.scaffolding.rian.pt</a><span>Graham Scaffolding, redireciona para gbscaffolding.com</span></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
